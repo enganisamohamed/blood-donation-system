@@ -1,0 +1,196 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:sans-serif;
+}
+
+body{
+    background:#dfe3e8;
+    min-height:100vh;
+    padding:40px 20px;
+    color:#222;
+}
+
+.container{
+    width:100%;
+    max-width:850px;
+    margin:auto;
+    background:#fff;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+header{
+    text-align:center;
+    margin-bottom:35px;
+}
+header h1{
+    font-size:55px;
+    color:#dc2626;
+    margin-bottom:10px;
+    
+}
+
+header p{
+    color:#b7c2d0;
+    font-size:30px;
+}
+
+.box,
+.listBox{
+    margin-bottom:30px;
+}
+
+.box h3,
+.listBox h3{
+    color:#111827;
+    margin-bottom:18px;
+    font-size:26px;
+}
+
+input,
+select{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    background:#fff;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+input:focus,
+select:focus{
+    border-color:#dc2626;
+}
+
+button{
+    width:100%;
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#dc2626;
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    margin-top:10px;
+}
+
+button:hover{
+    background:#b91c1c;
+}
+
+ul{
+    list-style:none;
+    margin-top:15px;
+}
+
+li{
+    background:#f8fafc;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    margin-bottom:15px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    border-left:5px solid #22c55e;
+
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+
+    transition:0.3s;
+}
+
+li:last-child{
+    margin-bottom:0;
+}
+
+li:hover{
+    transform:translateY(-2px);
+
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+.match{
+    border-left:5px solid #dc2626;
+}
+
+.info{
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+}
+
+.name{
+    font-size:18px;
+    font-weight:bold;
+}
+
+.city{
+    color:#64748b;
+    font-size:14px;
+}
+.blood{
+    background:#dc2626;
+    color:#fff;
+
+    padding:6px 12px;
+
+    border-radius:30px;
+
+    font-size:12px;
+
+    font-weight:bold;
+
+    width:fit-content;
+
+    margin-top:6px;
+}
+
+.actions{
+    display:flex;
+    align-items:center;
+}
+.deleteBtn{
+    width:auto;
+
+    padding:10px 13px;
+
+    background:#ef4444;
+
+    border-radius:10px;
+
+    margin-top:0;
+}
+
+.deleteBtn:hover{
+    background:#dc2626;
+}
+
+@media(max-width:700px){
+
+}
